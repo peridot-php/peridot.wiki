@@ -2,6 +2,8 @@
 * [Scopes](#)
 * [DSLs](#)
 * [Shared Behaviors](#)
+* [Matchers](#)
+* [Mocks](#)
 
 ##Plugins
 
