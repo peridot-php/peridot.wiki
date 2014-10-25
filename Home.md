@@ -1,7 +1,7 @@
-[Events](#)
-[Scopes](#)
-[DSLs](#)
-[Shared Behaviors](#)
+* [Events](#)
+* [Scopes](#)
+* [DSLs](#)
+* [Shared Behaviors](#)
 
 ##Plugins
 
