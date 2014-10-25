@@ -10,7 +10,7 @@
 ###Additional Functionality
 
 * [Yo Plugin](https://github.com/peridot-php/peridot-yo-plugin) - Send Yo notification on test pass or fail
-* [HttpKernel Plugin](https://github.com/peridot-php/peridot-httpkernel-plugin) - Simply testing HttpKernel based applications - i.e Silex, Laravel, Symfony2
+* [HttpKernel Plugin](https://github.com/peridot-php/peridot-httpkernel-plugin) - Simplify testing HttpKernel based applications.
 
 ###Reporters
 * [Code Coverage Reporters](https://github.com/peridot-php/peridot-code-coverage-reporters) - Add code coverage reporters to Peridot - WIP
