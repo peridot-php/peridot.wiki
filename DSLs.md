@@ -140,7 +140,6 @@ Feature("chdir","
 We just have to change how `Context` is used:
 
 ```php
-<?php
 use Peridot\Runner\Context;
 
 function Feature($name, $description,  callable $fn) 
@@ -172,3 +171,83 @@ function Then($description, callable $fn)
     $test->getScope()->acceptanceDslTitle = "Then";
 }
 ```
+
+##Custom reporters for custom DSLs
+Custom DSLs are great when the occasion calls for them, and we can make them even more useful by adding reporters for them. We can easily build a `FeatureReporter` for our custom feature DSL by extending the default `SpecReporter`:
+
+```php
+namespace Peridot\Example;
+
+use Peridot\Core\Test;
+use Peridot\Reporter\SpecReporter;
+
+/**
+ * The FeatureReporter extends SpecReporter to be more friendly with feature language
+ *
+ * @package Peridot\Example
+ */
+class FeatureReporter extends SpecReporter
+{
+    /**
+     * @param Test $test
+     */
+    public function onTestPassed(Test $test)
+    {
+        $title = $this->handleGivenWhen($test);
+
+        $this->output->writeln(sprintf(
+            "  %s%s %s",
+            $this->indent(),
+            $this->color('success', $title),
+            $this->color('muted', $test->getDescription())
+        ));
+    }
+
+    /**
+     * Given and When don't represent true tests themselves, so we decrement
+     * the "passing" count that is reported for each one
+     *
+     * @param Test $test
+     * @return string
+     */
+    protected function handleGivenWhen(Test $test)
+    {
+        $scope = $test->getScope();
+        $title = $scope->acceptanceDslTitle;
+        if (preg_match('/Given|When/', $title)) {
+            $this->passing--;
+        }
+        return $title;
+    }
+}
+```
+
+Using our `peridot.php` file, we can register our reporter and DSL by leveraging a couple of [events](/peridot-php/peridot/wiki/Events):
+
+```php
+//peridot.php
+require_once __DIR__ . '/vendor/autoload.php';
+
+return function($emitter) {
+    $emitter->on('peridot.configure', function($config) {
+        $config->setDsl(__DIR__ . '/src/feature.dsl.php');
+        $config->setGrep('*.feature.php');
+    });
+
+    $emitter->on('peridot.reporters', function($input, $reporters) {
+        $reporters->register('feature', 'A feature reporter', 'Peridot\Example\FeatureReporter');
+    }); 
+};
+```
+
+Now that we have our custom reporter in place, we can use it like so:
+
+```
+$ vendor/bin/peridot features/ -r feature
+```
+
+And presto!
+
+![Peridot acceptance testing](https://raw.githubusercontent.com/peridot-php/peridot-dsl-example/master/output.png "Peridot acceptance testing")
+
+The source code for the examples used on this page can be found [here](https://github.com/peridot-php/peridot-dsl-example).
