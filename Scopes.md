@@ -2,6 +2,8 @@ Scopes are a very powerful feature of Peridot. All tests and suites in Peridot h
 
 A scope's most basic use is a place to safely store state for a test without causing collisions with tests themselves. When a test or suite makes a reference to `$this` it is actually referring to the `Scope` of that test or suite.
 
+`Scope` objects are passed from parent nodes to their children.
+
 ##Extending functionality with scopes
 Since `$this` refers to a `Scope` inside of a test or suite, it gives us the ability to add additional state and behavior to that `Scope`.
 
@@ -69,3 +71,28 @@ describe('The home page', function() {
     });
 });
 ```
+
+###How child scopes work
+If a request for a method or property is made in a test or suite, and it does not exist on the root scope of that test or suite, the root scope will search all of it's descendants for a match.
+
+This method allows us to build a hierarchy of child scopes containing specialized behavior and state without using traditional inheritance. We can visualize such a hierarchy like this:
+
+```
+                           +-----------+                        
+                           |    Test   |                                          
+                           +-----+-----+                        
+                                 |                              
+                                 |                              
+                           +-----+-----+                        
+                           |   Scope   |                        
+                           +-----------+                        
+                           |           |                        
+       +-------+--------+--+           +--+-----------------+
+       | WebDriverScope |                 | MockObjectScope |               
+       +-------+--------+                 +-----------------+
+               |                                                   
+               |                                                                                                      
+   +-----------+-----------+                                       
+   | SpecialWebDriverScope |                                                            
+   +-----------------------+                                       
+```  
