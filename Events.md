@@ -31,3 +31,24 @@ Fires after the Peridot application is configured.
 
 *Event Arguments:*
 * [Configuration](http://peridot-php.github.io/docs/class-Peridot.Configuration.html) $configuration
+
+###peridot.execute
+Fires right before Peridot starts execution. Happens after CLI options are parsed and before specs are loaded.
+
+*Event Arguments:*
+* [InputInterface](http://peridot-php.github.io/docs/class-Symfony.Component.Console.Input.InputInterface.html) $input
+* [OutputInterface](http://peridot-php.github.io/docs/class-Symfony.Component.Console.Output.OutputInterface.html) $output
+
+###peridot.reporters
+Fires when Peridot reporters are registered. Useful for registering additional reporters.
+
+*Event Arguments:*
+* [InputInterface](http://peridot-php.github.io/docs/class-Symfony.Component.Console.Input.InputInterface.html) $input
+* [ReporterFactory](http://peridot-php.github.io/docs/class-Peridot.Reporter.ReporterFactory.html) $reporters
+
+###peridot.load
+Fires right before Peridot starts loading tests. Useful for changing loading behavior.
+
+*Event Arguments:*
+* [Command](http://peridot-php.github.io/docs/class-Peridot.Console.Command.html) $command
+* [Configuration](http://peridot-php.github.io/docs/class-Peridot.Configuration.html) $configuration
