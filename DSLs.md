@@ -1,6 +1,6 @@
 We really like the BDD style testing language of `describe`, `context`, `it`, `beforeEach`, and `afterEach`.
 
-The default DSL (Domain Specific Language) allows us to use that language when testing. However, those functions are simple wrappers around the Peridot runner [context](http://peridot-php.github.io/docs/class-Peridot.Runner.Context.html).
+The default DSL (Domain Specific Language) allows us to use that language when testing. However, those functions are just simple wrappers around the Peridot runner [context](http://peridot-php.github.io/docs/class-Peridot.Runner.Context.html).
 
 [Context](http://peridot-php.github.io/docs/class-Peridot.Runner.Context.html) is the only singleton used in Peridot, and it is used to build our tree of tests. The default DSL uses `Context` like so:
 
