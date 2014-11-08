@@ -52,3 +52,81 @@ Fires right before Peridot starts loading tests. Useful for changing loading beh
 *Event Arguments:*
 * [Command](http://peridot-php.github.io/docs/class-Peridot.Console.Command.html) $command
 * [Configuration](http://peridot-php.github.io/docs/class-Peridot.Configuration.html) $configuration
+
+###peridot.end
+Fires right before the Peridot application exits. Useful for cleanup and analyzing results of an entire run.
+
+*Event Arguments:*
+* integer $exitCode
+* [InputInterface](http://peridot-php.github.io/docs/class-Symfony.Component.Console.Input.InputInterface.html) $input
+* [OutputInterface](http://peridot-php.github.io/docs/class-Symfony.Component.Console.Output.OutputInterface.html) $output
+
+##runner.start
+Fires right before the suite runner starts.
+
+*Event Arguments:*
+No arguments
+
+##runner.end
+Fires right after the suite runner ends.
+
+*Event Arguments:*
+No Arguments
+
+##suite.start
+Fires right before a suite runs.
+
+*Event Arguments:*
+* [Suite](http://peridot-php.github.io/docs/class-Peridot.Core.Suite.html) $suite
+
+##suite.end
+Fires right after a suite runs.
+
+*Event Arguments:*
+* [Suite](http://peridot-php.github.io/docs/class-Peridot.Core.Suite.html) $suite
+
+##suite.halt
+Peridot does not fire this, but if the event emitter fires this, it will signal the suite to stop running.
+
+*Event Arguments:*
+No arguments
+
+##test.passed
+Fires when a test passes.
+
+*Event Arguments:*
+* [Test](http://peridot-php.github.io/docs/class-Peridot.Core.Test.html) $test
+
+##test.pending
+Fires when a test pends.
+
+*Event Arguments:*
+* [Test](http://peridot-php.github.io/docs/class-Peridot.Core.Test.html) $test
+
+##test.failed
+Fires when a test fails.
+
+*Event Arguments:*
+* [Test](http://peridot-php.github.io/docs/class-Peridot.Core.Test.html) $test
+* [Exception](http://peridot-php.github.io/docs/class-Exception.html) $exception
+
+##test.start
+Fires right before a test runs.
+
+*Event Arguments:*
+* [Test](http://peridot-php.github.io/docs/class-Peridot.Core.Test.html) $test
+
+##test.end
+Fires right after a test runs.
+
+*Event Arguments:*
+* [Test](http://peridot-php.github.io/docs/class-Peridot.Core.Test.html) $test
+
+##error
+Fires when a PHP error occurs. The standard error arguments passed to a function registered via PHP's native `set_error_handler` will be passed to this event.
+
+*Event Arguments:*
+* integer $errno
+* string $errstr
+* string $errfile
+* string $errline
