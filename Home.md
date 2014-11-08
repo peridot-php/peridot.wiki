@@ -15,7 +15,7 @@
 * [Prophecy Plugin](https://github.com/peridot-php/peridot-prophecy-plugin) - Add prophecy to tests and auto inject mocks.
 
 ###Reporters
-* [Code Coverage Reporters](https://github.com/peridot-php/peridot-code-coverage-reporters) - Add code coverage reporters to Peridot - WIP
+* [Code Coverage Reporters](https://github.com/peridot-php/peridot-code-coverage-reporters) - Add code coverage reporters to Peridot
 
 ##Examples
 [Yo Plugin](https://github.com/peridot-php/peridot-yo-plugin) | [HttpKernel Plugin](https://github.com/peridot-php/peridot-httpkernel-plugin) | [Prophecy Plugin](https://github.com/peridot-php/peridot-prophecy-plugin)
