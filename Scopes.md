@@ -95,4 +95,8 @@ This method allows us to build a hierarchy of child scopes containing specialize
    +-----------+-----------+                                       
    | SpecialWebDriverScope |                                                            
    +-----------------------+                                       
-```  
+```
+
+##Plugins that leverage scopes
+* [Prophecy plugin](https://github.com/peridot-php/peridot-prophecy-plugin) - auto inject mocks into scope and adds `getProphet()` method to tests.
+* [HttpKernel plugin](https://github.com/peridot-php/peridot-httpkernel-plugin) - adds a `$client` property to tests that leverages [BrowserKit](http://symfony.com/components/BrowserKit) functionality.
