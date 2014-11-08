@@ -1,7 +1,7 @@
 * [Events](Events)
 * [Scopes](Scopes)
 * [DSLs](DSLs)
-* [Shared Behaviors](#)
+* [Shared Behaviors](Shared-Behaviors)
 * [Matchers](#)
 * [Mocks](#)
 
