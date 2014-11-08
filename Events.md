@@ -15,3 +15,19 @@ return function(EventEmitterInterface $emitter) {
 ```
 
 ##Event Reference
+
+The following is a list of all the events that Peridot uses, and the arguments that are included with them.
+
+###peridot.start
+Fires when the Peridot application is first constructed. This event is useful for defining additional
+CLI arguments and options. This is how the [watcher plugin](https://github.com/peridot-php/peridot-watcher-plugin) adds the `--watch` option to Peridot.
+
+*Event Arguments:*
+* [Environment](http://peridot-php.github.io/docs/class-Peridot.Console.Environment.html) $environment
+* [Application](http://peridot-php.github.io/docs/class-Peridot.Console.Application.html) $application
+
+###peridot.configure
+Fires after the Peridot application is configured.
+
+*Event Arguments:*
+* [Configuration](http://peridot-php.github.io/docs/class-Peridot.Configuration.html) $configuration
