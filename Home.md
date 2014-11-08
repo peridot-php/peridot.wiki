@@ -11,6 +11,8 @@
 
 * [Yo Plugin](https://github.com/peridot-php/peridot-yo-plugin) - Send Yo notification on test pass or fail
 * [HttpKernel Plugin](https://github.com/peridot-php/peridot-httpkernel-plugin) - Simplify testing HttpKernel based applications.
+* [Watcher Plugin](https://github.com/peridot-php/peridot-watcher-plugin) - Re-run tests when a file changes.
+* [Prophecy Plugin](https://github.com/peridot-php/peridot-prophecy-plugin) - Add prophecy to tests and auto inject mocks.
 
 ###Reporters
 * [Code Coverage Reporters](https://github.com/peridot-php/peridot-code-coverage-reporters) - Add code coverage reporters to Peridot - WIP
