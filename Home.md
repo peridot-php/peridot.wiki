@@ -16,6 +16,7 @@
 
 ###Reporters
 * [Code Coverage Reporters](https://github.com/peridot-php/peridot-code-coverage-reporters) - Add code coverage reporters to Peridot
+* [Dot Reporter](https://github.com/peridot-php/peridot-dot-reporter) - Standard dot matrix reporter
 
 ##Examples
 [Yo Plugin](https://github.com/peridot-php/peridot-yo-plugin) | [HttpKernel Plugin](https://github.com/peridot-php/peridot-httpkernel-plugin) | [Prophecy Plugin](https://github.com/peridot-php/peridot-prophecy-plugin)
