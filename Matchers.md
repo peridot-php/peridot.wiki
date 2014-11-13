@@ -20,3 +20,4 @@ Peridot does not have an equivalent to this (yet), but there are tons of awesome
 * [Espérance](https://github.com/esperance/esperance)
 * [Expectation](https://github.com/expectation-php/peridot-expectation)
 * [Assert](https://github.com/beberlei/assert)
+* [Verify](https://github.com/Codeception/Verify)
