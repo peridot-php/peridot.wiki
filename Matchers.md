@@ -14,7 +14,7 @@ However, many people prefer the use of matcher libraries that expose an interfac
 expect($result)->toBe(true);
 ```
 
-Peridot does not have an equivalent to this (yet), but there are tons of awesome options out there. To list a few:
+We wrote a matcher library of our own known as [Leo](https://github.com/peridot-php/leo), and we think you will find it most enjoyable. If Leo is not to your liking, there are plenty of other options out there.
 
 * [Hamcrest](https://github.com/hamcrest/hamcrest-php)
 * [Espérance](https://github.com/esperance/esperance)
