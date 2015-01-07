@@ -27,10 +27,11 @@ CLI arguments and options. This is how the [watcher plugin](https://github.com/p
 * [Application](http://peridot-php.github.io/docs/class-Peridot.Console.Application.html) $application
 
 ###peridot.configure
-Fires after the Peridot application is configured.
+Fires after the Peridot application is configured. Typically used to override configuration options or configure the Peridot runner instance.
 
 *Event Arguments:*
 * [Configuration](http://peridot-php.github.io/docs/class-Peridot.Configuration.html) $configuration
+* [Application](http://peridot-php.github.io/docs/class-Peridot.Console.Application.html) $application
 
 ###peridot.execute
 Fires right before Peridot starts execution. Happens after CLI options are parsed and before specs are loaded.
