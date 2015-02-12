@@ -69,10 +69,10 @@ Fires right before the suite runner starts.
 No arguments
 
 ##runner.end
-Fires right after the suite runner ends.
+Fires right after the suite runner ends. Is passed the time it took to run as a float.
 
 *Event Arguments:*
-No Arguments
+* float $time
 
 ##suite.start
 Fires right before a suite runs.
