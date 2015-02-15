@@ -9,7 +9,7 @@
 
 ###Additional Functionality
 
-* [Yo Plugin](https://github.com/peridot-php/peridot-yo-plugin) - Send Yo notification on test pass or fail
+* [Yo Plugin](https://github.com/peridot-php/peridot-yo-plugin) - Send Yo notifications on test pass or fail
 * [HttpKernel Plugin](https://github.com/peridot-php/peridot-httpkernel-plugin) - Simplify testing HttpKernel based applications.
 * [Watcher Plugin](https://github.com/peridot-php/peridot-watcher-plugin) - Re-run tests when a file changes.
 * [Prophecy Plugin](https://github.com/peridot-php/peridot-prophecy-plugin) - Add prophecy to tests and auto inject mocks.
