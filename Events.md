@@ -74,6 +74,13 @@ Fires right after the suite runner ends. Is passed the time it took to run as a 
 *Event Arguments:*
 * float $time
 
+##suite.define
+Fires right before a suite definition is executed. Ideal for passing arguments
+to the definition function.
+
+*Event Arguments:*
+* [Suite](http://peridot-php.github.io/docs/class-Peridot.Core.Suite.html) $suite
+
 ##suite.start
 Fires right before a suite runs.
 
