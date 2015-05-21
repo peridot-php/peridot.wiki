@@ -22,4 +22,4 @@
 ##Examples
 [Yo Plugin](https://github.com/peridot-php/peridot-yo-plugin) | [HttpKernel Plugin](https://github.com/peridot-php/peridot-httpkernel-plugin) | [Prophecy Plugin](https://github.com/peridot-php/peridot-prophecy-plugin) | [Leo](https://github.com/peridot-php/leo) | [Concurrency Plugin](https://github.com/peridot-php/peridot-concurrency)
 
-[Peridot](https://github.com/peridot-php/peridot)
+[Peridot](https://github.com/peridot-php/peridot), [Padawan.php](https://github.com/mkusher/padawan.php)
