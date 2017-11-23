@@ -5,7 +5,7 @@ Peridot does not include any mocking tools out of the box. There are some great 
 
 Peridot can make good use of Prophecy via the [Prophecy plugin](https://github.com/peridot-php/peridot-prophecy-plugin)
 
-##Prophecy plugin
+## Prophecy plugin
 
 The Prophecy plugin mixes in a `getProphet()` method into test [scopes](/peridot-php/peridot/wiki/Scopes)
 
