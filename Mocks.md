@@ -29,7 +29,7 @@ describe('Vendor\Namespace\Klass', function() {
 });
 ```
 
-##Checking post conditions in afterEach()
+## Checking post conditions in afterEach()
 We can set up expectations for our mocks in test definitions and then verify weather or not those conditions were met in via `afterEach()`:
 
 ```php
